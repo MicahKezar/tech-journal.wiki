@@ -19,3 +19,6 @@ Cons:
 Not cost efficient.
 Used for short distance.
 Circuit is complex.
+
+For PC's, storage devices and computer manufacturers use SATA Cables. SATA uses a software that's compatible with older PATA standards but substitutes a seven-wire cable for the 40-wire cable. A SATA cable uses two wires for the back and forth data transfer, and three wires for shielding and ground.
+
