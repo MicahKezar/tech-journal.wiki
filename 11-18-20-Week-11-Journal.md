@@ -32,3 +32,12 @@ Ransomware: Locks a computer and usually threatens to delete all the contents un
 Keylogger: Logs a users keystrokes to try to get usernames and passwords. 
 
 Botnet: Spreads to other computers to all be under control by one user. These are especially good for Distributed Denial of Service attacks. 
+
+
+**In your own words, define social engineering.  Locate an online resource that discusses a social engineering attack.  Provide a brief explanation on what happened and what was the impact. (NOTE: You could add the terms "case study" in your search to limit results)**
+
+Social Engineering is manipulating other people to gain information from them. A perfect and simple example of Social Engineering is making a IP Logger and convincing someone to click on it. 
+
+**Which form of multifactor authentication could be implemented on Skiff 100 computers to prevent someone from being able to login if they stole credentials?  (Refer back to Table 18.1) Why did you choose those options?**
+
+Any sort of two factor authentication would work. Like every username and password being linked to a phone number for authentication. This would prevent someone who stole credentials from logging in UNLESS they also had the phone.
