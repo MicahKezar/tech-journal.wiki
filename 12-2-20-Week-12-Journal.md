@@ -26,3 +26,11 @@ Hand Scanner: Just like the fingerprint reader, the hand scanner requires a palm
 Retinal Scanner: An eye scanner. According to LG Electronics, the iris is the most distinguishable human characteristic.
 
 Voice Recognition: Uses a persons voice to unlock a device. It involves a person to speak into a microphone. 
+
+3 Questions: 
+
+**Why would you boot into Safe Mode to run an antivirus scan?:** Because booting into safe mode will not give the virus an opportunity to run but can then fully allow the Antivirus to take the precautions that need to be taken. 
+
+**Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?:** I did some extra research on this topic and found that if you're infected by ransomware, you want to restart your computer as physically possible as to not give the ransomware enough time to encrypt but enough time for you to potentially move some of your files over to another hard drive before its too late. If you're infected by something like a Rootkit, shutting down is a horrible idea because the rootkit has set hooks that allows it sneak through the next reboot. A rootkit can't reach kernel level without a restart. 
+
+**What is the native antivirus tool for Windows?  How does it compare to other antivirus products?** Windows Defender is the native antivirus tool. I know for a fact that a lot of antivirus products can do better, but I'm extra careful when it comes to making sure what I download is legitimate, so having a fancy Antivirus isn't really a concern for me. The last time I got a virus was when I was 11 trying to get mods for Minecraft. I've learned the hard way of telling something malicious from something legitimate. 
