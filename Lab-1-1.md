@@ -19,5 +19,5 @@ Nslookup will tell you the address of a website and other information.
 **Document how you open a command prompt on Windows.**
 
 Start
-Type “cmd”
+Type “cmd"
 Enter
