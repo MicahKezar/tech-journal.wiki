@@ -9,7 +9,7 @@ Ping will just create a small conversation with any other ip address provided.
 Tracert will tell you the specific jumps your computer makes to make contact with a specific ip.
 Nslookup will tell you the address of a website and other information.
 
-**⦁How do you use each one?**
+**How do you use each one?**
 
 “ipconfig” or “ipconfig /all” 
 “ping xxx.xxx.x.x” or “ping www.google.com”
