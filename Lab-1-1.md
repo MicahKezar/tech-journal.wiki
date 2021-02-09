@@ -16,7 +16,7 @@ Nslookup will tell you the address of a website and other information.
 “tracert xxx.xxx.x.x” or “tracert www.google.com”
 “nslookup www.google.com”
 
-**⦁Document how you open a command prompt on Windows.**
+**Document how you open a command prompt on Windows.**
 
 Start
 Type “cmd”
