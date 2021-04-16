@@ -1,0 +1,3 @@
+**Reflect on the Packet Tracer portion of your lab.  What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish.**
+
+This lab I had an easier time with. Everything was clearly labeled and was very easy to configure. The main lesson I've learned is to make sure you're organized. By having the lab clearly labeled with everything needed to configure, it definitely made my time setting this network up a breeze. I am a very disorganized person so this is definitely an area where I need to improve.
