@@ -1,0 +1,3 @@
+Make sure to reflect on this lab, your difficulties with it and those new items covered to include configuration specifics of classful subnetting, RIP, Serial Connections and any IOS commands you experimented with.  
+
+Some of the difficulties I experienced was setting up the connections to each individual router with the serial ports. Eventually though, I was able to get it to work properly. I feel like I have definitely learned a little bit more when dealing with subnetting. There are a few areas that are a still a little confusing, but with more practice I will definitely be able to get the hang of it.
