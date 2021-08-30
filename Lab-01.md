@@ -1,0 +1,1 @@
+This weeks lab wasn't necessarily difficult, just tedious. Luckily, its the first class. I just have to get back into the swing of things. I was able to get everything in the lab working, but it did take a while. Hopefully I'll have an easier time next week.
