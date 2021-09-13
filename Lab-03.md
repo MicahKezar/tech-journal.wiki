@@ -10,5 +10,6 @@ The solution to my problem was I renamed my DHCP server to the proper name, and 
 Overall, the lab wasn't difficult. I just ran into my own problems. I decided to make a notepad document with all my various device names too.
 
 ## New Commands
-cat .bash_history | See the history of the user commands entered into the console
-cat /dev/null > ~/.bash_history | Clear the bash history
+* cat .bash_history | See the history of the user commands entered into the console
+
+* cat /dev/null > ~/.bash_history | Clear the bash history
