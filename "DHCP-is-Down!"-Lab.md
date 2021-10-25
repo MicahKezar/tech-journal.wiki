@@ -6,4 +6,4 @@ Here are the steps I took to get a new DHCP server to work.
 
 * I went to my workstation and set my interface to DHCP.
 
-It worked.
+It worked!
