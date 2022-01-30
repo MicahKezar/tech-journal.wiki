@@ -1,0 +1,1 @@
+This lab was very simple. All I had to do was go to the PfSense management portal via my workstation. Once I was in there, I went to services, and DHCP Server. I filled all of the boxes that needed to be filled with the correct info, and restarted the firewall. Back on my workstation, I set my IPv4 to automatically determine, and the DHCP server worked. 
