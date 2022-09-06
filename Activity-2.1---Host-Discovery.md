@@ -46,6 +46,12 @@ The protocols used were TCP and ICMP. Common ports used were 39750 and 80, with 
 ## Deliverable 6
 **Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep.txt similarly to the code written for ping and fping.  Take a screenshot that shows the execution and output.**
 
+### Code: 
+```bash
+sudo nmap -n -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' >> sweep3.txt
+```
+
+### Results:
 ![image7](https://user-images.githubusercontent.com/71364527/188685877-c84ddaaa-a324-4ba0-bc7c-558fc45e29a0.png)
 
 
