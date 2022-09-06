@@ -2,12 +2,16 @@
 
 ## Deliverable 1
 Provide a screenshot similar to the one below that shows 1 outbound ping and the captured request and reply.
+
 ![image4](https://user-images.githubusercontent.com/71364527/188685368-9a19d821-bd7a-471a-bbcf-e9d68a686c8c.png)
 
 ## Deliverable 2
 Collaborate with your teammates from Module 1 to write either a bash script or or one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50  your script should output a list of "up ip addresses" into a file called sweep.txt.  Submit a screenshot similar to the redacted one below that shows either your 1 liner command or source code, followed by a cat of sweep.txt.
+
 ![image6](https://user-images.githubusercontent.com/71364527/188685512-23979767-4376-4b49-9fc3-edcc0aec498f.png)
+
 ![image1](https://user-images.githubusercontent.com/71364527/188685530-eb180303-5511-453e-a3bd-3e63baa3ee4a.png)
+
 ![image3](https://user-images.githubusercontent.com/71364527/188685556-52cb37f0-8ae8-41e3-80bd-af83d6bbb68a.png)
 
 
