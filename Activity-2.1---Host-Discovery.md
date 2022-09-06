@@ -54,4 +54,5 @@ sudo nmap -n -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' >> sweep3.txt
 ### Results:
 ![image7](https://user-images.githubusercontent.com/71364527/188685877-c84ddaaa-a324-4ba0-bc7c-558fc45e29a0.png)
 
-
+## Reflections
+Luckily, I didn't run into too many issues. I was able to google separate bash related questions, and combine code I found to achieve my end result. For example, I found a segment of code to scan for only live IP's, and then I found out how to append my results to a .txt file. 
