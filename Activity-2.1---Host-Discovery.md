@@ -24,6 +24,12 @@ for i in {1..254} ;do (ping 10.0.5.$i -c 1 -w 5 >/dev/null && echo "10.0.5.$i" &
 ## Deliverable 3
 **Now, do the same thing with fping.  Investigate the switches that allow you to provide a range of ip addresses as well as reporting the "up" hosts.  You may need to throw out error messages.  Provide a screenshot similar to the one below.**
 
+### Code:
+```bash
+sudo fping -s -a -g 10.0.5.1 10.0.5.50 -r 1 >> sweep2.txt
+```
+
+### Results:
 ![image2](https://user-images.githubusercontent.com/71364527/188685804-d466e451-ac2b-4013-80c4-4464a9d6e7e6.png)
 
 ## Deliverable 4
