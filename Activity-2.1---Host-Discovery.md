@@ -18,13 +18,20 @@ Collaborate with your teammates from Module 1 to write either a bash script or o
 ## Deliverable 3
 Now, do the same thing with fping.  Investigate the switches that allow you to provide a range of ip addresses as well as reporting the "up" hosts.  You may need to throw out error messages.  Provide a screenshot similar to the one below.
 
+![image2](https://user-images.githubusercontent.com/71364527/188685804-d466e451-ac2b-4013-80c4-4464a9d6e7e6.png)
+
 ## Deliverable 4
 Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up.  3xecute nmap with this exercise.  Capture traffic on wg0 using Wireshark.  Provide a screenshot of your wireshark output.  
+
+![image5](https://user-images.githubusercontent.com/71364527/188685839-a76db094-575c-4fd0-9e25-937a5320c67e.png)
+
 
 ## Deliverable 5
 Closely examine What destination ports and protocols were used in the use case?  What observations do you have when comparing this to the ping and fping tests?
 
 ## Deliverable 6
 Write a bash one liner or script that conducts an nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep.txt similarly to the code written for ping and fping.  Take a screenshot that shows the execution and output.
+
+![image7](https://user-images.githubusercontent.com/71364527/188685877-c84ddaaa-a324-4ba0-bc7c-558fc45e29a0.png)
 
 
