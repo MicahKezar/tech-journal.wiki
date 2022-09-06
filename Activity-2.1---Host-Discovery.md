@@ -5,14 +5,15 @@
 
 ![image4](https://user-images.githubusercontent.com/71364527/188685368-9a19d821-bd7a-471a-bbcf-e9d68a686c8c.png)
 
-Code:
-```bash
-for i in {1..254} ;do (ping 10.0.5.$i -c 1 -w 5 >/dev/null && echo "10.0.5.$i" &) ;done >> sweep.txt
-```
 
 ## Deliverable 2
 **Collaborate with your teammates from Module 1 to write either a bash script or or one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50  your script should output a list of "up ip addresses" into a file called sweep.txt.  Submit a screenshot similar to the redacted one below that shows either your 1 liner command or source code, followed by a cat of sweep.txt.**
 
+### Code:
+```bash
+for i in {1..254} ;do (ping 10.0.5.$i -c 1 -w 5 >/dev/null && echo "10.0.5.$i" &) ;done >> sweep.txt
+```
+### Results:
 ![image6](https://user-images.githubusercontent.com/71364527/188685512-23979767-4376-4b49-9fc3-edcc0aec498f.png)
 
 ![image1](https://user-images.githubusercontent.com/71364527/188685530-eb180303-5511-453e-a3bd-3e63baa3ee4a.png)
