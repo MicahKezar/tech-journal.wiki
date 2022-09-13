@@ -5,7 +5,7 @@
 
 `copy run start` will copy the running configuration file to the startup configuration file, meaning any changes you made on the running device will be saved for next startup.
 
-`interface _ethernet/number_` allows you to configure a specific port on the switch.
+`interface __ethernet/number` allows you to configure a specific port on the switch.
 
 `switchport access vlan` sets the VLAN for the interface you're on.
 
