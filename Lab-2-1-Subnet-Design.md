@@ -5,7 +5,7 @@
 
 `copy run start` will copy the running configuration file to the startup configuration file, meaning any changes you made on the running device will be saved for next startup.
 
-`interface ethernet/number` allows you to configure a specific port on the switch.
+`interface FastEthernet 0/x` allows you to configure a specific port on the switch. To configure a range of ports, you can do `interface range FastEthernet 0/x-y`
 
 `switchport access vlan` sets the VLAN for the interface you're on.
 
