@@ -5,7 +5,9 @@ To configure OSPF with MD5, you first must enter these commands on every single 
 
 
 `ip routing`
+
 `router ospf 1`
+
 `area 0 authentication message-digest`
 
 ## Adding your networks
@@ -19,6 +21,7 @@ Next, you want to run these next commands on the Interfaces or VLAN's you want t
 
 
 `ip ospf message-digest-key 1 md5 your_password`
+
 `ip ospf authentication message-digest`
 
 Now that you have all of this done, OSPF should now be working properly.
