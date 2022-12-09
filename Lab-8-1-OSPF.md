@@ -14,6 +14,7 @@ To configure OSPF with MD5, you first must enter these commands on every single 
 To add your other networks, you must run this command:
 
 `network x.x.x.0 0.0.0.x area 0`
+
          network wildcard
 
 ## Interface / Vlan Configuration
