@@ -15,7 +15,7 @@ To add your other networks, you must run this command:
 
 `network x.x.x.0 0.0.0.x area 0`
 
-         network wildcard
+where x.x.x.0 is your Network Address, and 0.0.0.x is your Wildcard Mask.
 
 ## Interface / Vlan Configuration
 Next, you want to run these next commands on the Interfaces or VLAN's you want to have OSPF on:
